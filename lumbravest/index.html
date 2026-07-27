@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lumbravest - AI Powered Food Orchestration Platform. Digital Infrastructure for Resilient Food Systems Indonesia.">
+    <meta name="theme-color" content="#0a1f0d">
+    
+    <!-- Preload Critical Assets -->
+    <link rel="preload" as="font" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" crossorigin>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <title>Lumbravest | AI Powered Food Orchestration Platform</title>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-tree">
+            <svg viewBox="0 0 100 100" class="tree-logo">
+                <path d="M50 90 L50 50" stroke="#4ade80" stroke-width="2" fill="none"/>
+                <circle cx="50" cy="40" r="15" fill="#4ade80" opacity="0.8"/>
+                <circle cx="35" cy="50" r="10" fill="#22c55e" opacity="0.6"/>
+                <circle cx="65" cy="50" r="10" fill="#22c55e" opacity="0.6"/>
+                <circle cx="50" cy="25" r="8" fill="#86efac" opacity="0.7"/>
+            </svg>
+        </div>
+        <div class="loading-text">Menumbuhkan Sistem...</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="main-nav" class="main-nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <svg viewBox="0 0 40 40" class="logo-icon">
+                    <path d="M20 35 L20 20" stroke="currentColor" stroke-width="2" fill="none"/>
+                    <circle cx="20" cy="15" r="6" fill="currentColor"/>
+                    <circle cx="14" cy="20" r="4" fill="currentColor" opacity="0.7"/>
+                    <circle cx="26" cy="20" r="4" fill="currentColor" opacity="0.7"/>
+                </svg>
+                <span class="logo-text">LUMBRAVEST</span>
+            </div>
+            
+            <div class="nav-links desktop-only">
+                <a href="#reality" class="nav-link">Realita</a>
+                <a href="#solution" class="nav-link">Solusi</a>
+                <a href="#how-it-works" class="nav-link">Cara Kerja</a>
+                <a href="#stakeholders" class="nav-link">Ekosistem</a>
+                <a href="#join" class="nav-link">Bergabung</a>
+            </div>
+            
+            <button class="nav-cta cta-primary">
+                Hitung Potensi Aset
+            </button>
+            
+            <button class="mobile-menu-btn mobile-only" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <!-- Progress Bar -->
+        <div class="scroll-progress">
+            <div class="progress-bar"></div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div id="mobile-nav" class="mobile-nav">
+        <div class="mobile-nav-content">
+            <a href="#reality" class="mobile-nav-link">Realita</a>
+            <a href="#solution" class="mobile-nav-link">Solusi</a>
+            <a href="#how-it-works" class="mobile-nav-link">Cara Kerja</a>
+            <a href="#stakeholders" class="mobile-nav-link">Ekosistem</a>
+            <a href="#join" class="mobile-nav-link">Bergabung</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div id="hero-canvas" class="hero-canvas"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    AI Powered Food Orchestration Platform
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Indonesia Tidak</span>
+                    <span class="title-line highlight">Kekurangan Pangan</span>
+                    <span class="title-line">Yang Hilang Adalah</span>
+                    <span class="title-line highlight">Koordinasi</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Kami tidak menambah aset. Kami membuat aset yang sudah ada menjadi lebih bernilai melalui orkestrasi AI.
+                </p>
+                <div class="hero-cta-group">
+                    <button class="cta-primary cta-large" data-action="calculate">
+                        <span>Hitung Potensi Aset Saya</span>
+                        <svg viewBox="0 0 24 24" class="cta-icon">
+                            <path d="M12 2L15 8L21 9L17 14L18 20L12 17L6 20L7 14L3 9L9 8L12 2Z" fill="currentColor"/>
+                        </svg>
+                    </button>
+                    <button class="cta-secondary cta-large" data-action="learn">
+                        <span>Lihat Cara Kerja</span>
+                        <svg viewBox="0 0 24 24" class="cta-icon">
+                            <path d="M8 5V19L19 12L8 5Z" fill="currentColor"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <!-- Scroll Indicator -->
+                <div class="scroll-indicator">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                    <span>Scroll untuk menjelajah</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reality Section -->
+        <section id="reality" class="reality-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">REALITA</span>
+                    <h2 class="section-title">Masalah Bukan Kekurangan,<br>Tapi Koordinasi</h2>
+                </div>
+                
+                <div class="reality-grid">
+                    <div class="reality-card" data-stat="food-loss">
+                        <div class="stat-number">30%</div>
+                        <div class="stat-label">Food Loss Indonesia</div>
+                        <div class="stat-description">Pangan terbuang sebelum sampai ke konsumen</div>
+                        <div class="card-visual">
+                            <div class="waste-animation"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="reality-card" data-stat="idle-capacity">
+                        <div class="stat-number">45%</div>
+                        <div class="stat-label">Idle Capacity Gudang</div>
+                        <div class="stat-description">Kapasitas menganggur tanpa utilisasi optimal</div>
+                        <div class="card-visual">
+                            <div class="warehouse-animation"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="reality-card" data-stat="empty-trucks">
+                        <div class="stat-number">60%</div>
+                        <div class="stat-label">Truk Kembali Kosong</div>
+                        <div class="stat-description">Armada tidak efisien dalam distribusi</div>
+                        <div class="card-visual">
+                            <div class="truck-animation"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="reality-card" data-stat="cold-storage">
+                        <div class="stat-number">Rp 15T</div>
+                        <div class="stat-label">Kerugian Cold Storage</div>
+                        <div class="stat-description">Infrastruktur dingin tidak terhubung dengan baik</div>
+                        <div class="card-visual">
+                            <div class="cold-animation"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Asset Type Selection -->
+        <section id="assets" class="assets-section">
+            <div class="section-container">
+                <div class="section-header centered">
+                    <span class="section-tag">APA YANG ANDA MILIKI?</span>
+                    <h2 class="section-title">Pilih Aset Anda</h2>
+                    <p class="section-subtitle">Kami akan menyesuaikan solusi berdasarkan profil aset Anda</p>
+                </div>
+                
+                <div class="asset-selector">
+                    <button class="asset-card" data-asset="farmer">
+                        <div class="asset-icon">🌾</div>
+                        <div class="asset-name">Petani / Produsen</div>
+                        <div class="asset-desc">Lahan pertanian, hasil panen</div>
+                    </button>
+                    
+                    <button class="asset-card" data-asset="warehouse">
+                        <div class="asset-icon">🏭</div>
+                        <div class="asset-name">Gudang</div>
+                        <div class="asset-desc">Fasilitas penyimpanan</div>
+                    </button>
+                    
+                    <button class="asset-card" data-asset="logistics">
+                        <div class="asset-icon">🚛</div>
+                        <div class="asset-name">Armada Logistik</div>
+                        <div class="asset-desc">Transportasi & distribusi</div>
+                    </button>
+                    
+                    <button class="asset-card" data-asset="cold-storage">
+                        <div class="asset-icon">❄</div>
+                        <div class="asset-name">Cold Storage</div>
+                        <div class="asset-desc">Penyimpanan bersuhu terkontrol</div>
+                    </button>
+                    
+                    <button class="asset-card" data-asset="distributor">
+                        <div class="asset-icon">📦</div>
+                        <div class="asset-name">Distributor</div>
+                        <div class="asset-desc">Jaringan distribusi</div>
+                    </button>
+                    
+                    <button class="asset-card" data-asset="retail">
+                        <div class="asset-icon">🏪</div>
+                        <div class="asset-name">Retail</div>
+                        <div class="asset-desc">Toko, pasar, supermarket</div>
+                    </button>
+                    
+                    <button class="asset-card" data-asset="investor">
+                        <div class="asset-icon">💰</div>
+                        <div class="asset-name">Investor</div>
+                        <div class="asset-desc">Modal & pendanaan</div>
+                    </button>
+                    
+                    <button class="asset-card" data-asset="cooperative">
+                        <div class="asset-icon">🤝</div>
+                        <div class="asset-name">Koperasi / BUMN</div>
+                        <div class="asset-desc">Organisasi kolektif</div>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Digital Asset Passport -->
+        <section id="passport" class="passport-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">DIGITAL ASSET PASSPORT</span>
+                    <h2 class="section-title">Setiap Aset Memiliki Identitas Digital</h2>
+                </div>
+                
+                <div class="passport-showcase">
+                    <div class="passport-card">
+                        <div class="passport-header">
+                            <div class="passport-icon">🏭</div>
+                            <div class="passport-title">
+                                <h3>Gudang Sejahtera</h3>
+                                <p>Digital Asset ID: #GS-2024-001</p>
+                            </div>
+                        </div>
+                        
+                        <div class="passport-metrics">
+                            <div class="metric">
+                                <div class="metric-label">Lokasi</div>
+                                <div class="metric-value">Surabaya, Jawa Timur</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-label">Kapasitas</div>
+                                <div class="metric-value">5,000 m²</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-label">Utilisasi</div>
+                                <div class="metric-value">
+                                    <div class="utilization-bar">
+                                        <div class="utilization-fill" style="width: 65%"></div>
+                                    </div>
+                                    <span>65%</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-label">Idle Time</div>
+                                <div class="metric-value">35% available</div>
+                            </div>
+                        </div>
+                        
+                        <div class="passport-scores">
+                            <div class="score-card">
+                                <div class="score-value trust-score">87</div>
+                                <div class="score-label">Trust Score</div>
+                            </div>
+                            <div class="score-card">
+                                <div class="score-value capability-score">92</div>
+                                <div class="score-label">Capability Score</div>
+                            </div>
+                            <div class="score-card">
+                                <div class="score-value opportunity-score">Rp 2.4M</div>
+                                <div class="score-label">Estimated Opportunity</div>
+                            </div>
+                        </div>
+                        
+                        <div class="passport-ai-recommendation">
+                            <div class="ai-badge">
+                                <svg viewBox="0 0 24 24" class="ai-icon">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+                                    <circle cx="12" cy="12" r="3"/>
+                                </svg>
+                                AI Recommendation
+                            </div>
+                            <p>Optimalkan kapasitas idle dengan matching ke distributor lokal. Potensi peningkatan revenue 40% dalam 3 bulan.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="passport-visualization">
+                        <div id="passport-graph" class="graph-container"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How AI Works -->
+        <section id="how-it-works" class="how-it-works-section">
+            <div class="section-container">
+                <div class="section-header centered">
+                    <span class="section-tag">BAGAIMANA AI BEKERJA</span>
+                    <h2 class="section-title">Dari Aset Terisolasi<br>Menjadi Jaringan Cerdas</h2>
+                </div>
+                
+                <div class="ai-process-flow">
+                    <div class="process-step" data-step="1">
+                        <div class="step-number">01</div>
+                        <div class="step-icon">📊</div>
+                        <h3>Asset Input</h3>
+                        <p>Data aset Anda diinput ke dalam sistem</p>
+                    </div>
+                    
+                    <div class="process-connector">
+                        <svg viewBox="0 0 100 20">
+                            <path d="M0 10 L100 10" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    
+                    <div class="process-step" data-step="2">
+                        <div class="step-number">02</div>
+                        <div class="step-icon">🕸️</div>
+                        <h3>Knowledge Graph</h3>
+                        <p>Aset dipetakan dalam graph pengetahuan</p>
+                    </div>
+                    
+                    <div class="process-connector">
+                        <svg viewBox="0 0 100 20">
+                            <path d="M0 10 L100 10" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    
+                    <div class="process-step" data-step="3">
+                        <div class="step-number">03</div>
+                        <div class="step-icon">🧠</div>
+                        <h3>Capability Mapping</h3>
+                        <p>AI menganalisis kemampuan & constraint</p>
+                    </div>
+                    
+                    <div class="process-connector">
+                        <svg viewBox="0 0 100 20">
+                            <path d="M0 10 L100 10" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    
+                    <div class="process-step" data-step="4">
+                        <div class="step-number">04</div>
+                        <div class="step-icon">🔗</div>
+                        <h3>AI Matching</h3>
+                        <p>Pencocokan optimal dengan aset lain</p>
+                    </div>
+                    
+                    <div class="process-connector">
+                        <svg viewBox="0 0 100 20">
+                            <path d="M0 10 L100 10" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    
+                    <div class="process-step" data-step="5">
+                        <div class="step-number">05</div>
+                        <div class="step-icon">⚡</div>
+                        <h3>Optimization</h3>
+                        <p>Rekomendasi aksi untuk maksimalkan nilai</p>
+                    </div>
+                    
+                    <div class="process-connector">
+                        <svg viewBox="0 0 100 20">
+                            <path d="M0 10 L100 10" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    
+                    <div class="process-step" data-step="6">
+                        <div class="step-number">06</div>
+                        <div class="step-icon">📈</div>
+                        <h3>Continuous Learning</h3>
+                        <p>Sistem belajar dan meningkat terus-menerus</p>
+                    </div>
+                </div>
+                
+                <div id="ai-visualization" class="ai-visualization-container">
+                    <canvas id="ai-canvas"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Value Chain Transformation -->
+        <section id="value-chain" class="value-chain-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">TRANSFORMASI VALUE CHAIN</span>
+                    <h2 class="section-title">Dari Linear Menuju Adaptive Network</h2>
+                </div>
+                
+                <div class="transformation-stages">
+                    <div class="stage" data-stage="linear">
+                        <div class="stage-indicator">
+                            <span class="stage-number">1</span>
+                        </div>
+                        <div class="stage-content">
+                            <h3>Linear Supply Chain</h3>
+                            <p>Produsen → Distributor → Retail → Konsumen</p>
+                            <div class="stage-visual linear-visual">
+                                <div class="node">Produsen</div>
+                                <div class="arrow">→</div>
+                                <div class="node">Distributor</div>
+                                <div class="arrow">→</div>
+                                <div class="node">Retail</div>
+                                <div class="arrow">→</div>
+                                <div class="node">Konsumen</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="stage" data-stage="network">
+                        <div class="stage-indicator">
+                            <span class="stage-number">2</span>
+                        </div>
+                        <div class="stage-content">
+                            <h3>Network Model</h3>
+                            <p>Koneksi multi-arah antar stakeholder</p>
+                            <div class="stage-visual network-visual">
+                                <div id="network-graph"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="stage" data-stage="adaptive">
+                        <div class="stage-indicator">
+                            <span class="stage-number">3</span>
+                        </div>
+                        <div class="stage-content">
+                            <h3>Adaptive Network</h3>
+                            <p>Jaringan yang beradaptasi secara real-time</p>
+                            <div class="stage-visual adaptive-visual">
+                                <div id="adaptive-graph"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="stage" data-stage="orchestration">
+                        <div class="stage-indicator">
+                            <span class="stage-number">4</span>
+                        </div>
+                        <div class="stage-content">
+                            <h3>AI Orchestration</h3>
+                            <p>Orkestrasi cerdas oleh Lumbravest AI</p>
+                            <div class="stage-visual orchestration-visual">
+                                <div id="orchestration-graph"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stakeholders -->
+        <section id="stakeholders" class="stakeholders-section">
+            <div class="section-container">
+                <div class="section-header centered">
+                    <span class="section-tag">EKOSISTEM</span>
+                    <h2 class="section-title">Siapa Yang Bisa Bergabung</h2>
+                    <p class="section-subtitle">Semua pemain dalam ekosistem pangan Indonesia</p>
+                </div>
+                
+                <div class="stakeholder-grid">
+                    <div class="stakeholder-card">
+                        <div class="stakeholder-icon">🌾</div>
+                        <h3>Petani & Produsen</h3>
+                        <ul>
+                            <li>Akses pasar lebih luas</li>
+                            <li>Harga lebih adil</li>
+                            <li>Reduced food loss</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="stakeholder-card">
+                        <div class="stakeholder-icon">🏭</div>
+                        <h3>Pemilik Gudang</h3>
+                        <ul>
+                            <li>Optimasi utilisasi</li>
+                            <li>Revenue dari idle capacity</li>
+                            <li>Smart inventory management</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="stakeholder-card">
+                        <div class="stakeholder-icon">🚛</div>
+                        <h3>Perusahaan Logistik</h3>
+                        <ul>
+                            <li>Reduced empty trips</li>
+                            <li>Better route optimization</li>
+                            <li>Increased fleet utilization</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="stakeholder-card">
+                        <div class="stakeholder-icon">❄</div>
+                        <h3>Cold Storage</h3>
+                        <ul>
+                            <li>Better capacity planning</li>
+                            <li>Dynamic pricing</li>
+                            <li>Energy efficiency</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="stakeholder-card">
+                        <div class="stakeholder-icon">🏪</div>
+                        <h3>Retail & Distributor</h3>
+                        <ul>
+                            <li>Fresh produce guarantee</li>
+                            <li>Reduced waste</li>
+                            <li>Better supply visibility</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="stakeholder-card">
+                        <div class="stakeholder-icon">🏦</div>
+                        <h3>Investor & BUMN</h3>
+                        <ul>
+                            <li>Data-driven decisions</li>
+                            <li>Portfolio optimization</li>
+                            <li>National impact tracking</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Onboarding Timeline -->
+        <section id="join" class="join-section">
+            <div class="section-container">
+                <div class="section-header centered">
+                    <span class="section-tag">CARA BERGABUNG</span>
+                    <h2 class="section-title">Mulai Dalam 6 Langkah</h2>
+                </div>
+                
+                <div class="onboarding-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker">1</div>
+                        <div class="timeline-content">
+                            <h3>Daftar</h3>
+                            <p>Buat akun dan verifikasi identitas</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-connector"></div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker">2</div>
+                        <div class="timeline-content">
+                            <h3>Upload Data</h3>
+                            <p>Input data aset dan kapasitas</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-connector"></div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker">3</div>
+                        <div class="timeline-content">
+                            <h3>AI Audit</h3>
+                            <p>Sistem menganalisis aset Anda</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-connector"></div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker">4</div>
+                        <div class="timeline-content">
+                            <h3>Capability Score</h3>
+                            <p>Dapatkan skor kemampuan aset</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-connector"></div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker">5</div>
+                        <div class="timeline-content">
+                            <h3>Valuasi</h3>
+                            <p>Estimasi nilai dan potensi</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-connector"></div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker">6</div>
+                        <div class="timeline-content">
+                            <h3>Aktif</h3>
+                            <p>Mulai menerima rekomendasi AI</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="join-cta-container">
+                    <button class="cta-primary cta-large">
+                        <span>Mulai Sekarang</span>
+                        <svg viewBox="0 0 24 24" class="cta-icon">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </button>
+                    <p class="cta-note">Proses pendaftaran gratis. Tidak ada biaya tersembunyi.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section">
+            <div class="section-container">
+                <div class="section-header centered">
+                    <span class="section-tag">FAQ</span>
+                    <h2 class="section-title">Pertanyaan Umum</h2>
+                </div>
+                
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Apa sebenarnya Lumbravest?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Lumbravest adalah AI Powered Food Orchestration Platform - infrastruktur digital untuk sistem pangan Indonesia yang resilien. Kami menghubungkan aset, data, dan keputusan untuk menciptakan efisiensi maksimal.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Mengapa Lumbravest dibuat?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Indonesia tidak kekurangan pangan. Masalahnya adalah koordinasi. Aset yang tidak terhubung, idle capacity yang tinggi, dan food loss yang besar. Lumbravest hadir untuk menyelesaikan masalah koordinasi ini.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Apakah data saya aman?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Keamanan data adalah prioritas utama. Kami menggunakan enkripsi end-to-end, compliance dengan standar internasional, dan kontrol akses berlapis. Data Anda hanya digunakan untuk memberikan rekomendasi optimal.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Berapa lama proses onboarding?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Proses onboarding biasanya memakan waktu 2-5 hari kerja, tergantung kompleksitas aset Anda. AI audit berjalan otomatis, namun verifikasi manual diperlukan untuk memastikan akurasi data.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Bagaimana cara AI bekerja?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>AI kami memetakan setiap aset ke dalam Knowledge Graph, menganalisis capability dan constraint, kemudian melakukan matching optimal dengan aset lain dalam jaringan. Sistem terus belajar dari setiap interaksi untuk meningkatkan akurasi rekomendasi.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Apa syarat untuk bergabung?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Syarat utama adalah memiliki aset dalam ekosistem pangan (lahan, gudang, armada, cold storage, dll), dokumen legal yang valid, dan komitmen untuk berbagi data secara transparan untuk kepentingan optimasi bersama.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Section -->
+        <section id="impact" class="impact-section">
+            <div class="section-container">
+                <div class="section-header centered">
+                    <span class="section-tag">DAMPAK</span>
+                    <h2 class="section-title">Bersama Membangun<br>Ketahanan Pangan Indonesia</h2>
+                </div>
+                
+                <div class="impact-stats">
+                    <div class="impact-stat">
+                        <div class="impact-number" data-target="10000">0</div>
+                        <div class="impact-label">Petani Terhubung</div>
+                    </div>
+                    <div class="impact-stat">
+                        <div class="impact-number" data-target="5000">0</div>
+                        <div class="impact-label">Aset Teroptimasi</div>
+                    </div>
+                    <div class="impact-stat">
+                        <div class="impact-number" data-target="30">0</div>
+                        <div class="impact-label">% Pengurangan Food Loss</div>
+                    </div>
+                    <div class="impact-stat">
+                        <div class="impact-number" data-target="5000000000">0</div>
+                        <div class="impact-label">Nilai Ekonomi Dibuka (Rp)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section id="final-cta" class="final-cta-section">
+            <div class="section-container">
+                <div class="final-cta-content">
+                    <h2 class="final-cta-title">Siap Mengoptimalkan Aset Anda?</h2>
+                    <p class="final-cta-subtitle">Bergabunglah dengan revolusi orkestrasi pangan Indonesia</p>
+                    <div class="final-cta-buttons">
+                        <button class="cta-primary cta-large">
+                            <span>Hitung Potensi Aset Saya</span>
+                        </button>
+                        <button class="cta-secondary cta-large">
+                            <span>Jadwalkan Demo</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <svg viewBox="0 0 40 40" class="logo-icon">
+                        <path d="M20 35 L20 20" stroke="currentColor" stroke-width="2" fill="none"/>
+                        <circle cx="20" cy="15" r="6" fill="currentColor"/>
+                        <circle cx="14" cy="20" r="4" fill="currentColor" opacity="0.7"/>
+                        <circle cx="26" cy="20" r="4" fill="currentColor" opacity="0.7"/>
+                    </svg>
+                    <span>LUMBRAVEST</span>
+                </div>
+                <p>AI Powered Food Orchestration Platform</p>
+                <p>Digital Infrastructure for Resilient Food Systems</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Platform</h4>
+                    <a href="#how-it-works">Cara Kerja</a>
+                    <a href="#assets">Aset</a>
+                    <a href="#stakeholders">Ekosistem</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Perusahaan</h4>
+                    <a href="#">Tentang Kami</a>
+                    <a href="#">Karir</a>
+                    <a href="#">Kontak</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <a href="#">Research</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Documentation</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Security</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Lumbravest. All rights reserved.</p>
+            <p>Dibangun untuk Indonesia</p>
+        </div>
+    </footer>
+
+    <!-- Floating Assistant LUMI -->
+    <div id="lumi-assistant" class="lumi-assistant">
+        <div class="lumi-orb">
+            <div class="orb-glow"></div>
+            <div class="orb-core">
+                <svg viewBox="0 0 24 24" class="sprout-icon">
+                    <path d="M12 22C12 22 4 18 4 12C4 6 8 2 12 2C16 2 20 6 20 12C20 18 12 22 12 22Z" fill="currentColor"/>
+                    <path d="M12 8V16" stroke="#0a1f0d" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M12 12L8 10" stroke="#0a1f0d" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M12 12L16 10" stroke="#0a1f0d" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </div>
+        </div>
+        
+        <div class="lumi-chat">
+            <div class="chat-bubble">
+                <p id="lumi-message">Halo! 👋</p>
+            </div>
+            <div class="chat-options" id="lumi-options">
+                <button class="chat-option" data-response="farmer">Saya Petani</button>
+                <button class="chat-option" data-response="warehouse">Saya Punya Gudang</button>
+                <button class="chat-option" data-response="logistics">Saya Punya Armada</button>
+                <button class="chat-option" data-response="other">Lainnya</button>
+            </div>
+        </div>
+        
+        <button class="lumi-toggle" aria-label="Toggle assistant">
+            <svg viewBox="0 0 24 24">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    
+    <script src="js/utils.js"></script>
+    <script src="js/lenis-config.js"></script>
+    <script src="js/three-hero.js"></script>
+    <script src="js/d3-visualizations.js"></script>
+    <script src="js/gsap-animations.js"></script>
+    <script src="js/lumi-assistant.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
